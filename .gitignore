@@ -31,3 +31,6 @@ dist-ssr
 
 # Netlify
 .netlify
+.env
+.env.*
+!.env.example
